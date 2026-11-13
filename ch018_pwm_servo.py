@@ -20,7 +20,7 @@ def set_servo_angle(angle):
     elif angle > 180:
         angle = 180
 
-    # 将 0-180 度映射到 25-127 -> 28-130 的占空比
+    # 将 0-180 度映射到 25-127 的占空比，修正为 28-130
     # duty = int(25 + (angle / 180) * (127 - 25))
     duty = int(28 + (angle / 180) * (130 - 28))
 
