@@ -18,7 +18,7 @@ while True:
         btn_state = btn.value()
         print(btn_state)
 
-        # 延时 100 毫秒防抖
+        # 休眠 100ms 防抖
         sleep_ms(100)
     except KeyboardInterrupt:
         print("程序被用户中断，退出循环。")

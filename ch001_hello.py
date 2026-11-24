@@ -13,7 +13,8 @@ while True:
         # 打印当前计数值
         print(f"Hello World! {count}")
         count += 1
-        # 延时 1 秒
+
+        # 休眠 1 秒
         # time.sleep(1)
         time.sleep_ms(1000)
     except KeyboardInterrupt:
