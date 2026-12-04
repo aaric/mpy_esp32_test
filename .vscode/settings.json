@@ -1,4 +1,21 @@
 {
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.autopep8",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.unusedImports": "explicit",
+            "source.organizeImports": "explicit"
+        }
+    },
+        "autopep8.args": [
+        "--max-line-length=120"
+    ],
+    "isort.args": [
+        "--profile",
+        "black",
+        "--line-length",
+        "120"
+    ],
     "python.languageServer": "Pylance",
     "python.analysis.typeCheckingMode": "basic",
     "python.analysis.diagnosticSeverityOverrides": {
